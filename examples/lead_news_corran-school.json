@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "source_type": "news",
+  "source_ref": null,
+  "source_url": null,
+  "relevant": true,
+  "relevance_score": 58,
+  "relevance_reasons": [
+    {
+      "reason": "New vehicle access onto a public road suggests highway works",
+      "source_text": "a new vehicle access from Hollins Lane"
+    }
+  ],
+  "reject_reason": null,
+  "project": {
+    "title": "Eastbrook Academy expansion with new vehicle access",
+    "description": "A £14m expansion of Eastbrook Academy on Hollins Lane: a two-storey teaching block and a new vehicle access from Hollins Lane.",
+    "address": "Eastbrook Academy, Hollins Lane, Eastbrook",
+    "postcode": null,
+    "local_authority": null,
+    "road_names": [
+      "Hollins Lane"
+    ],
+    "works_types": [
+      "education build",
+      "new access"
+    ],
+    "tm_needs": [
+      {
+        "need": "temporary_signals",
+        "inferred": true,
+        "source_text": null,
+        "reason": "Building a new access onto Hollins Lane usually needs signals or stop/go for the bellmouth and kerb works"
+      }
+    ]
+  },
+  "timeline": {
+    "start": "2027-04",
+    "end": null,
+    "duration_weeks": null,
+    "basis": "estimated",
+    "source_text": "Work is expected to start on site in the spring"
+  },
+  "size": {
+    "value_gbp_low": null,
+    "value_gbp_high": null,
+    "size_band": "large",
+    "basis": "estimated",
+    "source_text": null
+  },
+  "parties": [
+    {
+      "name": "Corran Build",
+      "role": "principal_contractor",
+      "entity_type": "company",
+      "source_text": "Corran Build has been named main contractor"
+    }
+  ],
+  "contact_target": {
+    "party_name": "Corran Build",
+    "role": "principal_contractor",
+    "entity_type": "company",
+    "email_address": null,
+    "reason": "Named main contractor in the news report"
+  },
+  "next_action": "email_contractor",
+  "email_draft": {
+    "to_party": "Corran Build",
+    "subject": "Eastbrook Academy, Hollins Lane access works",
+    "body": "Hi Corran Build team,\n\nI'm {{bdm_name}} from {{company_name}}. We're a traffic management firm based nearby in Northvale.\n\nCongrats on the Eastbrook Academy job. I read that the scheme includes a new vehicle access from Hollins Lane, so I thought I'd get in touch early in case you need cover for the access works when you start in the spring.\n\nWe can do portable traffic signals or stop/go for that kind of work, and we offer 24/7 call-out if anything gets knocked over out of hours.\n\nHappy to have a chat or price it up whenever suits.\n\nCheers,\n{{bdm_name}}\n{{company_name}}\n{{bdm_phone}}\n\nIf this isn't relevant, just reply and I won't contact you again."
+  },
+  "facts_to_verify": [
+    "Start date 'spring' is an estimate (April 2027 assumed); check it",
+    "Find a generic business email for Corran Build",
+    "Check the access works actually need TM on Hollins Lane (speed, width)"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "_note": "Made-up demo profile. Replace with the real firm's details. The agent may only claim what is listed here.",
+  "company_name": "{{company_name}}",
+  "bdm_name": "{{bdm_name}}",
+  "bdm_phone": "{{bdm_phone}}",
+  "patch": ["Northvale", "Eastbrook", "within 40 miles of the Northvale depot"],
+  "services": [
+    "portable traffic signals (2, 3 and 4-way)",
+    "stop/go",
+    "lane closures and road closures",
+    "footway closures and pedestrian diversions",
+    "temporary traffic management design and drawings",
+    "permit and TTRO applications support",
+    "night and weekend working"
+  ],
+  "claims": [
+    "NHSS 12A/B and 12D registered",
+    "Chapter 8 trained crews",
+    "24/7 call-out"
+  ],
+  "proof_points": [
+    "local depot in Northvale"
+  ],
+  "do_not_claim": ["prices", "availability dates", "past clients", "anything not listed above"]
+}

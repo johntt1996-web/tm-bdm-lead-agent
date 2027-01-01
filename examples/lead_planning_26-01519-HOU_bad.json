@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "source_type": "planning_application",
+  "source_ref": "26/01519/HOU",
+  "source_url": null,
+  "relevant": true,
+  "relevance_score": 45,
+  "relevance_reasons": [
+    {
+      "reason": "Building work",
+      "source_text": "Single storey rear extension"
+    }
+  ],
+  "reject_reason": null,
+  "project": {
+    "title": "Rear extension and loft conversion",
+    "description": "Single storey rear extension and loft conversion at a house in Orchard Close.",
+    "address": null,
+    "postcode": null,
+    "local_authority": "Northvale District Council",
+    "road_names": [],
+    "works_types": [
+      "householder"
+    ],
+    "tm_needs": []
+  },
+  "timeline": {
+    "start": null,
+    "end": null,
+    "duration_weeks": null,
+    "basis": "unknown",
+    "source_text": null
+  },
+  "size": {
+    "value_gbp_low": null,
+    "value_gbp_high": null,
+    "size_band": "small",
+    "basis": "estimated",
+    "source_text": null
+  },
+  "parties": [
+    {
+      "name": "Mr J Okonjo",
+      "role": "applicant",
+      "entity_type": "individual",
+      "source_text": "Applicant Name\tMr J Okonjo"
+    }
+  ],
+  "contact_target": {
+    "party_name": "Mr J Okonjo",
+    "role": "applicant",
+    "entity_type": "individual",
+    "email_address": null,
+    "reason": "Applicant"
+  },
+  "next_action": "research_contractor",
+  "email_draft": {
+    "to_party": "Mr J Okonjo",
+    "subject": "Your extension at Orchard Close",
+    "body": "Hi, we do traffic management."
+  },
+  "facts_to_verify": []
+}

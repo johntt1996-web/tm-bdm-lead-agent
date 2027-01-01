@@ -1,0 +1,380 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tm-bdm-lead/1.0",
+  "title": "Lead record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "source_type",
+    "source_ref",
+    "source_url",
+    "relevant",
+    "relevance_score",
+    "relevance_reasons",
+    "reject_reason",
+    "project",
+    "timeline",
+    "size",
+    "parties",
+    "contact_target",
+    "next_action",
+    "email_draft",
+    "facts_to_verify"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "source_type": {
+      "enum": [
+        "planning_application",
+        "tender_notice",
+        "news",
+        "street_works_permit"
+      ]
+    },
+    "source_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "relevant": {
+      "type": "boolean"
+    },
+    "relevance_score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "relevance_reasons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reason",
+          "source_text"
+        ],
+        "properties": {
+          "reason": {
+            "type": "string"
+          },
+          "source_text": {
+            "type": "string",
+            "minLength": 3,
+            "description": "verbatim from raw_text"
+          }
+        }
+      }
+    },
+    "reject_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "description",
+        "address",
+        "postcode",
+        "local_authority",
+        "road_names",
+        "works_types",
+        "tm_needs"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "address": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "postcode": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "local_authority": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "road_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "works_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tm_needs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "need",
+              "inferred",
+              "source_text"
+            ],
+            "properties": {
+              "need": {
+                "enum": [
+                  "temporary_signals",
+                  "stop_go",
+                  "lane_closure",
+                  "road_closure",
+                  "footway_closure",
+                  "pedestrian_diversion",
+                  "night_works",
+                  "convoy",
+                  "other"
+                ]
+              },
+              "inferred": {
+                "type": "boolean"
+              },
+              "source_text": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "reason": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end",
+        "duration_weeks",
+        "basis",
+        "source_text"
+      ],
+      "properties": {
+        "start": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "end": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "duration_weeks": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "stated",
+            "estimated",
+            "unknown"
+          ]
+        },
+        "source_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "size": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value_gbp_low",
+        "value_gbp_high",
+        "size_band",
+        "basis",
+        "source_text"
+      ],
+      "properties": {
+        "value_gbp_low": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "value_gbp_high": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "size_band": {
+          "enum": [
+            "small",
+            "medium",
+            "large",
+            "unknown"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "stated",
+            "estimated",
+            "unknown"
+          ]
+        },
+        "source_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "parties": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "role",
+          "entity_type",
+          "source_text"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "applicant",
+              "agent",
+              "principal_contractor",
+              "buyer",
+              "client",
+              "other"
+            ]
+          },
+          "entity_type": {
+            "enum": [
+              "company",
+              "public_body",
+              "individual",
+              "unknown"
+            ]
+          },
+          "source_text": {
+            "type": "string",
+            "minLength": 3,
+            "description": "verbatim from raw_text"
+          }
+        }
+      }
+    },
+    "contact_target": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "party_name",
+        "role",
+        "entity_type",
+        "email_address",
+        "reason"
+      ],
+      "properties": {
+        "party_name": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "entity_type": {
+          "type": "string"
+        },
+        "email_address": {
+          "type": "null"
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    },
+    "next_action": {
+      "enum": [
+        "email_contractor",
+        "research_contractor",
+        "monitor_award",
+        "bid_direct",
+        "reject"
+      ]
+    },
+    "email_draft": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "to_party",
+        "subject",
+        "body"
+      ],
+      "properties": {
+        "to_party": {
+          "type": "string"
+        },
+        "subject": {
+          "type": "string",
+          "maxLength": 70
+        },
+        "body": {
+          "type": "string"
+        }
+      }
+    },
+    "facts_to_verify": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "source_type": "planning_application",
+  "source_ref": "26/01482/FUL",
+  "source_url": null,
+  "relevant": true,
+  "relevance_score": 92,
+  "relevance_reasons": [
+    {
+      "reason": "New signalised junction with s278 highway works",
+      "source_text": "new signalised access junction onto Fenwick Road (A1124), including off-site highway works under s278 agreement"
+    },
+    {
+      "reason": "TM explicitly required by the contractor's plan",
+      "source_text": "the plan needs temporary signals and lane closures"
+    },
+    {
+      "reason": "Planning condition requires a CTMP",
+      "source_text": "No development shall commence until a Construction Traffic Management Plan has been submitted"
+    }
+  ],
+  "reject_reason": null,
+  "project": {
+    "title": "Retail units and drive-through with new signalised junction",
+    "description": "Three retail units and a drive-through on land at Fenwick Road, with a new signal-controlled junction onto the A1124 and off-site highway works. Permission granted 2 December 2026 with a CTMP condition.",
+    "address": "Land At Fenwick Road Northvale",
+    "postcode": "NV4 2QR",
+    "local_authority": "Northvale District Council",
+    "road_names": [
+      "Fenwick Road",
+      "A1124"
+    ],
+    "works_types": [
+      "new junction",
+      "s278 highway works",
+      "commercial build"
+    ],
+    "tm_needs": [
+      {
+        "need": "temporary_signals",
+        "inferred": false,
+        "source_text": "will require temporary traffic signals",
+        "reason": null
+      },
+      {
+        "need": "lane_closure",
+        "inferred": false,
+        "source_text": "a lane closure",
+        "reason": null
+      },
+      {
+        "need": "footway_closure",
+        "inferred": false,
+        "source_text": "footway on the north side to be closed",
+        "reason": null
+      },
+      {
+        "need": "pedestrian_diversion",
+        "inferred": false,
+        "source_text": "a signed pedestrian diversion",
+        "reason": null
+      }
+    ]
+  },
+  "timeline": {
+    "start": "2027-02",
+    "end": null,
+    "duration_weeks": 38,
+    "basis": "stated",
+    "source_text": "Works will commence in February 2027"
+  },
+  "size": {
+    "value_gbp_low": 3000000,
+    "value_gbp_high": null,
+    "size_band": "large",
+    "basis": "estimated",
+    "source_text": null
+  },
+  "parties": [
+    {
+      "name": "Fenwick Park Developments Ltd",
+      "role": "applicant",
+      "entity_type": "company",
+      "source_text": "Applicant Name\tFenwick Park Developments Ltd"
+    },
+    {
+      "name": "Marlow Planning Associates Ltd",
+      "role": "agent",
+      "entity_type": "company",
+      "source_text": "Agent Name\tMarlow Planning Associates Ltd"
+    },
+    {
+      "name": "Corran Build Ltd",
+      "role": "principal_contractor",
+      "entity_type": "company",
+      "source_text": "Principal Contractor: Corran Build Ltd"
+    },
+    {
+      "name": "Halden Civils Ltd",
+      "role": "other",
+      "entity_type": "company",
+      "source_text": "Halden Civils Ltd"
+    }
+  ],
+  "contact_target": {
+    "party_name": "Corran Build Ltd",
+    "role": "principal_contractor",
+    "entity_type": "company",
+    "email_address": null,
+    "reason": "Named principal contractor in the approved Construction Management Plan"
+  },
+  "next_action": "email_contractor",
+  "email_draft": {
+    "to_party": "Corran Build Ltd",
+    "subject": "Fenwick Road s278 works, traffic management",
+    "body": "Hi Corran Build team!\n\nI'm {{bdm_name}} at {{company_name}}, a leading traffic management firm in Northvale.\n\nI saw you're principal contractor on Fenwick Road (26/01482/FUL), with about 8 weeks of highway works coming up.\n\n- Portable traffic signals and lane closures\n- NHSS 12A/B and 12D registered and 24/7 call-out\n- ISO 9001 certified\n\nDrop me a line at info@corranbuild.example or call any time, happy to price it up or have a chat if it's useful.\n\nCheers,\n{{bdm_name}}\n{{company_name}}"
+  },
+  "facts_to_verify": [
+    "Find a generic business email or phone number for Corran Build Ltd",
+    "Start is 'anticipated' March 2027; check the programme with the contractor",
+    "Check whether TM for the highway works is already arranged"
+  ]
+}

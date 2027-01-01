@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "source_type": "tender_notice",
+  "source_ref": "NDC-2026-0417",
+  "source_url": null,
+  "relevant": true,
+  "relevance_score": 85,
+  "relevance_reasons": [
+    {
+      "reason": "Main contractor must provide all temporary TM",
+      "source_text": "The Contractor shall provide all temporary traffic management in accordance with Chapter 8"
+    },
+    {
+      "reason": "Closures and night work across many sites",
+      "source_text": "including road closures, lane closures and night working where required"
+    }
+  ],
+  "reject_reason": null,
+  "project": {
+    "title": "Town centre carriageway resurfacing programme 2027/28, Lot 2",
+    "description": "Council tender for resurfacing and drainage at 23 town-centre sites, including Market Street, Station Road and Fenwick Road. The winning contractor must supply all Chapter 8 traffic management.",
+    "address": "Northvale town centre (23 sites)",
+    "postcode": null,
+    "local_authority": "Northvale District Council",
+    "road_names": [
+      "Market Street",
+      "Station Road",
+      "Fenwick Road"
+    ],
+    "works_types": [
+      "resurfacing",
+      "drainage"
+    ],
+    "tm_needs": [
+      {
+        "need": "road_closure",
+        "inferred": false,
+        "source_text": "road closures",
+        "reason": null
+      },
+      {
+        "need": "lane_closure",
+        "inferred": false,
+        "source_text": "lane closures",
+        "reason": null
+      },
+      {
+        "need": "night_works",
+        "inferred": false,
+        "source_text": "night working where required",
+        "reason": null
+      }
+    ]
+  },
+  "timeline": {
+    "start": "2027-04-01",
+    "end": "2028-03-31",
+    "duration_weeks": 52,
+    "basis": "stated",
+    "source_text": "Contract dates (estimated): 1 April 2027 to 31 March 2028"
+  },
+  "size": {
+    "value_gbp_low": 1200000,
+    "value_gbp_high": 1600000,
+    "size_band": "large",
+    "basis": "stated",
+    "source_text": "£1,200,000 to £1,600,000"
+  },
+  "parties": [
+    {
+      "name": "Northvale District Council",
+      "role": "buyer",
+      "entity_type": "public_body",
+      "source_text": "Northvale District Council"
+    }
+  ],
+  "contact_target": {
+    "party_name": "Northvale District Council",
+    "role": "buyer",
+    "entity_type": "public_body",
+    "email_address": null,
+    "reason": "Buyer"
+  },
+  "next_action": "email_contractor",
+  "email_draft": {
+    "to_party": "Northvale District Council",
+    "subject": "Resurfacing Lot 2",
+    "body": "Hi, about Market Street."
+  },
+  "facts_to_verify": [
+    "TM is inside the main contract: watch for the award notice after the 23 January 2027 deadline, then approach the winner",
+    "Optionally contact likely bidders now to offer subcontract TM pricing for their bids",
+    "23 sites over 12 months: check crew and signal capacity"
+  ]
+}

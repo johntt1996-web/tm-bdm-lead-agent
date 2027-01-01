@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "source_type": "planning_application",
+  "source_ref": "26/01519/HOU",
+  "source_url": null,
+  "relevant": false,
+  "relevance_score": 3,
+  "relevance_reasons": [],
+  "reject_reason": "Householder extension and loft conversion by a private individual; no highway works",
+  "project": {
+    "title": "Rear extension and loft conversion",
+    "description": "Single storey rear extension and loft conversion at a house in Orchard Close.",
+    "address": null,
+    "postcode": null,
+    "local_authority": "Northvale District Council",
+    "road_names": [],
+    "works_types": [
+      "householder"
+    ],
+    "tm_needs": []
+  },
+  "timeline": {
+    "start": null,
+    "end": null,
+    "duration_weeks": null,
+    "basis": "unknown",
+    "source_text": null
+  },
+  "size": {
+    "value_gbp_low": null,
+    "value_gbp_high": null,
+    "size_band": "small",
+    "basis": "estimated",
+    "source_text": null
+  },
+  "parties": [],
+  "contact_target": null,
+  "next_action": "reject",
+  "email_draft": null,
+  "facts_to_verify": []
+}
